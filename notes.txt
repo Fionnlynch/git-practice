@@ -1,11 +1,12 @@
-Learning Git in 2 weeks
-I am mastering the local rhythm.
-Testing out branching for the first time!
-bug test
+Git & GitHub Command-Line Practice Notes
+
+Core Workflow Practised:
+- Checking repository status and staging changes (git status, git add)
+- Creating isolated feature branches (git checkout -b)
+- Resolving merge conflicts manually
+- Pushing local commits and syncing with GitHub (git push, git pull)
 
 --- HELPFUL GIT RESOURCES ---
-1. Learn Git Branching Game: https://js.org
-2. GitHub Skills Interactive Courses: https://github.com
-3. Git Cheat Sheet: https://github.com
-
-I am a genius
+1. Learn Git Branching Interactive Game: https://learngitbranching.js.org
+2. GitHub Skills Interactive Courses: https://skills.github.com
+3. Official Git Documentation: https://git-scm.com/doc
