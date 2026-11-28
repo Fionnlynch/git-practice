@@ -1,19 +1,24 @@
-# 🚀 Git & GitHub Acceleration Sprint
+# 🛠 Git & GitHub Workflow Practice
 
-A hands-on repository dedicated to mastering professional version control, local development rhythms, and cloud-based project automation within a compressed timeline.
+A sandbox repository used to practise core version control workflows, branching, and issue tracking strictly through the command line.
 
-## 🛠️ Tech Stack & Environment
-* **OS:** macOS (Unix / Zsh)
-* **Editor:** Visual Studio Code
-* **Version Control:** Git & GitHub Cloud
+---
 
-## 🧠 Core Competencies Mastered
-* **The Local Development Loop:** Regular tracking, staging, and atomic snapshots (`git status`, `git add .`, `git commit`).
-* **Isolated Branching Workflow:** Safe experimentation utilizing feature sandboxes (`git checkout -b`) and consolidating parallel code timelines.
-* **Merge Conflict Resolution:** Deliberately engineered timeline clashes, manually parsing Git conflict markers (`<<<<<<<` and `>>>>>>>`), and safely merging resolutions.
-* **Cloud Infrastructure Sync:** Managing remote repositories via `git push`, `git pull`, and upstream tracking configurations.
-* **Agile Project Automation:** Mapping development goals to live GitHub Issue tickets, linking them to visual Kanban Project Boards, and using terminal keyword scripts (`Closes #1`) to automate task pipelines.
+### 💻 Tools Used
+* **Version Control:** Git & GitHub
+* **Editor & Terminal:** VS Code, macOS Command Line / Terminal
 
-## 📁 Repository Structure
-* `notes.txt`: Core technical logs, documentation, and curriculum reference material.
-* `.gitignore`: Custom configurations designed to isolate repository code from local system clutter (e.g., Mac `.DS_Store` files).
+---
+
+### ✅ What I Practised
+* **Daily Git Workflow:** Tracking changes, staging files, and writing clear commit messages (`git status`, `git add`, `git commit`).
+* **Feature Branching:** Creating separate branches (`git checkout -b`) to work on changes safely before merging them back into `main`.
+* **Resolving Merge Conflicts:** Intentionally creating merge conflicts, inspecting conflict markers (`<<<<<<<` and `>>>>>>>`), and resolving them manually.
+* **Remote Syncing:** Pushing local branches to GitHub and pulling down updates (`git push`, `git pull`).
+* **Project Board Automation:** Linking GitHub Issues to pull requests using keywords (`Closes #1`) to automatically move tasks to "Done."
+
+---
+
+### 📁 Repository Structure
+* `notes.txt` – Practice logs and command-line reference notes.
+* `.gitignore` – Rules to keep macOS system files (such as `.DS_Store`) out of the repository.
